@@ -1,0 +1,29 @@
+# Global gitignore for common system and editor files
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Node
+node_modules/
